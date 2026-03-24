@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/hbris/OneDrive/Desktop/intecsystem/**)",
+      "Bash(gh auth:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where npm:*)",
+      "Bash(command -v npm)",
+      "Bash(\"/c/Program Files/nodejs/npm.cmd\" install)"
+    ]
+  }
+}
